@@ -1,0 +1,703 @@
+{
+  "num_samples": 20057,
+  "loss": 0.0036124957927093386,
+  "mean_auroc": 0.9704,
+  "mean_auprc": 0.4956,
+  "mean_f1_at_0.5": 0.2716,
+  "mean_f1_optimal": 0.5085,
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "Sinusal",
+      "auroc": 0.9836302607178966,
+      "auprc": 0.9940863143712879,
+      "f1_at_0.5": 0.958958625793457,
+      "f1_optimal": 0.9630443467835387,
+      "optimal_threshold": 0.45
+    },
+    {
+      "class_id": 1,
+      "class_name": "Regular",
+      "auroc": 0.9807112829615003,
+      "auprc": 0.9927329271832517,
+      "f1_at_0.5": 0.957196831703186,
+      "f1_optimal": 0.9600131319760472,
+      "optimal_threshold": 0.4
+    },
+    {
+      "class_id": 2,
+      "class_name": "Regularly irregular",
+      "auroc": 0.9611021243970823,
+      "auprc": 0.7477745852746992,
+      "f1_at_0.5": 0.42114776372909546,
+      "f1_optimal": 0.6771476698464988,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 3,
+      "class_name": "Irregularly irregular",
+      "auroc": 0.993131624187838,
+      "auprc": 0.7686637696572935,
+      "f1_at_0.5": 0.6420454382896423,
+      "f1_optimal": 0.7128309572156246,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 4,
+      "class_name": "Bradycardia",
+      "auroc": 0.9985249628542457,
+      "auprc": 0.9952844483950072,
+      "f1_at_0.5": 0.9648407697677612,
+      "f1_optimal": 0.9683365864227191,
+      "optimal_threshold": 0.4
+    },
+    {
+      "class_id": 5,
+      "class_name": "Atrial tachycardia (>= 100 BPM)",
+      "auroc": 0.9785056312331097,
+      "auprc": 0.47641153897266203,
+      "f1_at_0.5": 0.1881188154220581,
+      "f1_optimal": 0.5122615803675133,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 6,
+      "class_name": "Supraventricular tachycardia",
+      "auroc": 0.994062628240308,
+      "auprc": 0.8259387291783944,
+      "f1_at_0.5": 0.7948718070983887,
+      "f1_optimal": 0.8192771083843808,
+      "optimal_threshold": 0.45
+    },
+    {
+      "class_id": 7,
+      "class_name": "Ventricular tachycardia",
+      "auroc": 0.9952100077419642,
+      "auprc": 0.760522438025806,
+      "f1_at_0.5": 0.6626506447792053,
+      "f1_optimal": 0.7046632123987221,
+      "optimal_threshold": 0.4
+    },
+    {
+      "class_id": 8,
+      "class_name": "Ectopic atrial rhythm (< 100 BPM)",
+      "auroc": 0.994774556999511,
+      "auprc": 0.5525355438054877,
+      "f1_at_0.5": 0.3589743673801422,
+      "f1_optimal": 0.5882352940023068,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 9,
+      "class_name": "Junctional rhythm",
+      "auroc": 0.9607255509223166,
+      "auprc": 0.17992263987275411,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.2967032966869943,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 10,
+      "class_name": "Ventricular Rhythm",
+      "auroc": 0.9874288097747003,
+      "auprc": 0.6168165306310377,
+      "f1_at_0.5": 0.375,
+      "f1_optimal": 0.5877551020168263,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 11,
+      "class_name": "Premature atrial complex",
+      "auroc": 0.9770288496164115,
+      "auprc": 0.8003325412174342,
+      "f1_at_0.5": 0.6700314879417419,
+      "f1_optimal": 0.7526096033363643,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 12,
+      "class_name": "Premature ventricular complex",
+      "auroc": 0.9736793540822752,
+      "auprc": 0.807198808450155,
+      "f1_at_0.5": 0.6801947951316833,
+      "f1_optimal": 0.7465564738240595,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 13,
+      "class_name": "Afib",
+      "auroc": 0.9858148226573086,
+      "auprc": 0.7576451107043762,
+      "f1_at_0.5": 0.5830508470535278,
+      "f1_optimal": 0.6595949855288371,
+      "optimal_threshold": 0.4
+    },
+    {
+      "class_id": 14,
+      "class_name": "Atrial flutter",
+      "auroc": 0.9905798517866046,
+      "auprc": 0.7968704766058293,
+      "f1_at_0.5": 0.5700245499610901,
+      "f1_optimal": 0.796470588230609,
+      "optimal_threshold": 0.4
+    },
+    {
+      "class_id": 15,
+      "class_name": "1st degree AV block",
+      "auroc": 0.986608167620668,
+      "auprc": 0.8262688793093663,
+      "f1_at_0.5": 0.6824712157249451,
+      "f1_optimal": 0.7495495495450478,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 16,
+      "class_name": "2nd degree AV block - mobitz 1",
+      "auroc": 0.9040686078978859,
+      "auprc": 0.0005194805194805195,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.0,
+      "optimal_threshold": 0.5
+    },
+    {
+      "class_id": 17,
+      "class_name": "2nd degree AV block - mobitz 2",
+      "auroc": 0.9065030919609016,
+      "auprc": 0.1535492808711113,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.26666666648888887,
+      "optimal_threshold": 0.15000000000000002
+    },
+    {
+      "class_id": 18,
+      "class_name": "Third Degree AV Block",
+      "auroc": 0.9945746115801568,
+      "auprc": 0.40224192441551293,
+      "f1_at_0.5": 0.2083333283662796,
+      "f1_optimal": 0.44247787606703737,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 19,
+      "class_name": "Left bundle branch block",
+      "auroc": 0.9937110352374123,
+      "auprc": 0.8636188876413669,
+      "f1_at_0.5": 0.7446808218955994,
+      "f1_optimal": 0.7972350230231051,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 20,
+      "class_name": "Right bundle branch block",
+      "auroc": 0.9863053896285665,
+      "auprc": 0.8760338256781589,
+      "f1_at_0.5": 0.7123543620109558,
+      "f1_optimal": 0.7787610619439063,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 21,
+      "class_name": "Left anterior fascicular block",
+      "auroc": 0.9859560293762586,
+      "auprc": 0.4799787280149385,
+      "f1_at_0.5": 0.1287553757429123,
+      "f1_optimal": 0.48577680524101147,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 22,
+      "class_name": "Left posterior fascicular block",
+      "auroc": 0.9968801468801469,
+      "auprc": 0.6274465853799713,
+      "f1_at_0.5": 0.35555556416511536,
+      "f1_optimal": 0.5666666665722222,
+      "optimal_threshold": 0.4
+    },
+    {
+      "class_id": 23,
+      "class_name": "Nonspecific intraventricular conduction delay",
+      "auroc": 0.9433012773976062,
+      "auprc": 0.2138136484253914,
+      "f1_at_0.5": 0.023166023194789886,
+      "f1_optimal": 0.29136690646957975,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 24,
+      "class_name": "Delta wave",
+      "auroc": 0.9821874064464624,
+      "auprc": 0.7156589400730319,
+      "f1_at_0.5": 0.5714285969734192,
+      "f1_optimal": 0.6666666663888888,
+      "optimal_threshold": 0.4
+    },
+    {
+      "class_id": 25,
+      "class_name": "Wolff-Parkinson-White (Pre-excitation syndrome)",
+      "auroc": 0.9364041383563537,
+      "auprc": 0.3381247770042073,
+      "f1_at_0.5": 0.290909081697464,
+      "f1_optimal": 0.412698412632905,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 26,
+      "class_name": "Left axis deviation",
+      "auroc": 0.9753140922333309,
+      "auprc": 0.6859247341519585,
+      "f1_at_0.5": 0.3652641177177429,
+      "f1_optimal": 0.6392440244544789,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 27,
+      "class_name": "Right axis deviation",
+      "auroc": 0.9843688079699422,
+      "auprc": 0.7147217151691446,
+      "f1_at_0.5": 0.4956268072128296,
+      "f1_optimal": 0.6374045801465897,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 28,
+      "class_name": "Right superior axis",
+      "auroc": 0.9939409183746098,
+      "auprc": 0.49727853111837045,
+      "f1_at_0.5": 0.17391304671764374,
+      "f1_optimal": 0.48837209300432666,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 29,
+      "class_name": "Left atrial enlargement",
+      "auroc": 0.9707632090390377,
+      "auprc": 0.5821366212025719,
+      "f1_at_0.5": 0.139860138297081,
+      "f1_optimal": 0.5593395252780254,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 30,
+      "class_name": "Right atrial enlargement",
+      "auroc": 0.9599617980632286,
+      "auprc": 0.21206568262941483,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.29999999997000004,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 31,
+      "class_name": "Bi-atrial enlargement",
+      "auroc": 0.9715593004869695,
+      "auprc": 0.17099899805037425,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.27027027019722427,
+      "optimal_threshold": 0.2
+    },
+    {
+      "class_id": 32,
+      "class_name": "Left ventricular hypertrophy",
+      "auroc": 0.962049093249322,
+      "auprc": 0.686310610088771,
+      "f1_at_0.5": 0.3250620365142822,
+      "f1_optimal": 0.644315992290388,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 33,
+      "class_name": "Right ventricular hypertrophy",
+      "auroc": 0.9806523037887911,
+      "auprc": 0.4088472497280326,
+      "f1_at_0.5": 0.04571428522467613,
+      "f1_optimal": 0.448484848471258,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 34,
+      "class_name": "Acute MI",
+      "auroc": 0.9619690782637587,
+      "auprc": 0.17571314076171832,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.27397260272721585,
+      "optimal_threshold": 0.2
+    },
+    {
+      "class_id": 35,
+      "class_name": "Acute pericarditis",
+      "auroc": 0.9644862271321415,
+      "auprc": 0.09748987882148877,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.18181818173553718,
+      "optimal_threshold": 0.2
+    },
+    {
+      "class_id": 36,
+      "class_name": "ST elevation (anterior - V3-V4)",
+      "auroc": 0.9354252547765081,
+      "auprc": 0.19718319374848486,
+      "f1_at_0.5": 0.03773584961891174,
+      "f1_optimal": 0.25714285710612245,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 37,
+      "class_name": "ST elevation (septal - V1-V2)",
+      "auroc": 0.9329785203297851,
+      "auprc": 0.18134674494449055,
+      "f1_at_0.5": 0.035087719559669495,
+      "f1_optimal": 0.27368421049750696,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 38,
+      "class_name": "ST elevation (inferior - II, III, aVF)",
+      "auroc": 0.9131097016577742,
+      "auprc": 0.19822172290846046,
+      "f1_at_0.5": 0.06779661774635315,
+      "f1_optimal": 0.26373626370728176,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 39,
+      "class_name": "ST elevation (lateral - I, aVL, V5-V6)",
+      "auroc": 0.942055913835147,
+      "auprc": 0.20961630393422842,
+      "f1_at_0.5": 0.07017543911933899,
+      "f1_optimal": 0.2978723403938434,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 40,
+      "class_name": "ST elevation (posterior - V7-V8-V9)",
+      "auroc": 0.9565871588158216,
+      "auprc": 0.23858981399428064,
+      "f1_at_0.5": 0.042553193867206573,
+      "f1_optimal": 0.32098765428135956,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 41,
+      "class_name": "ST depression (anterior - V3-V4)",
+      "auroc": 0.9762937292125409,
+      "auprc": 0.4585353554278325,
+      "f1_at_0.5": 0.16727273166179657,
+      "f1_optimal": 0.5008347245325403,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 42,
+      "class_name": "ST depression (septal- V1-V2)",
+      "auroc": 0.9787286060472475,
+      "auprc": 0.45658710245017947,
+      "f1_at_0.5": 0.1617647111415863,
+      "f1_optimal": 0.499133448864833,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 43,
+      "class_name": "ST depression (inferior - II, III, aVF)",
+      "auroc": 0.9780485189483777,
+      "auprc": 0.45471092532434226,
+      "f1_at_0.5": 0.16236162185668945,
+      "f1_optimal": 0.4933333333251111,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 44,
+      "class_name": "ST depression (lateral - I, avL, V5-V6)",
+      "auroc": 0.9582581307420148,
+      "auprc": 0.41633397138213907,
+      "f1_at_0.5": 0.16993466019630432,
+      "f1_optimal": 0.4684975767291034,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 45,
+      "class_name": "ST downslopping",
+      "auroc": 0.9060410610339695,
+      "auprc": 0.3217537579787333,
+      "f1_at_0.5": 0.0555555559694767,
+      "f1_optimal": 0.3772954924843298,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 46,
+      "class_name": "ST upslopping",
+      "auroc": 0.9633238724532084,
+      "auprc": 0.40831404089087775,
+      "f1_at_0.5": 0.1764705777168274,
+      "f1_optimal": 0.46322378716019996,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 47,
+      "class_name": "T wave inversion (anterior - V3-V4)",
+      "auroc": 0.9570394770310832,
+      "auprc": 0.40306958815944544,
+      "f1_at_0.5": 0.09433962404727936,
+      "f1_optimal": 0.41121495326553786,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 48,
+      "class_name": "T wave inversion (septal- V1-V2)",
+      "auroc": 0.972374063693001,
+      "auprc": 0.4293275021889891,
+      "f1_at_0.5": 0.12201591581106186,
+      "f1_optimal": 0.4535519125621099,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 49,
+      "class_name": "T wave inversion (inferior - II, III, aVF)",
+      "auroc": 0.948312931965025,
+      "auprc": 0.4036858514148178,
+      "f1_at_0.5": 0.11650485545396805,
+      "f1_optimal": 0.4226519336958197,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 50,
+      "class_name": "T wave inversion (lateral -I, aVL, V5-V6)",
+      "auroc": 0.9571941372939946,
+      "auprc": 0.4192661842876126,
+      "f1_at_0.5": 0.07111111283302307,
+      "f1_optimal": 0.4457274826738369,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 51,
+      "class_name": "Q wave (anterior - V3-V4)",
+      "auroc": 0.9631585123068319,
+      "auprc": 0.5632966180820912,
+      "f1_at_0.5": 0.3188405930995941,
+      "f1_optimal": 0.5366568914877323,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 52,
+      "class_name": "Q wave (septal- V1-V2)",
+      "auroc": 0.9611209655903872,
+      "auprc": 0.47390778118772237,
+      "f1_at_0.5": 0.0625000074505806,
+      "f1_optimal": 0.48116646414968206,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 53,
+      "class_name": "Q wave (inferior - II, III, aVF)",
+      "auroc": 0.9381634099363448,
+      "auprc": 0.28347555552177933,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.3542435424310671,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 54,
+      "class_name": "Q wave (lateral- I, aVL, V5-V6)",
+      "auroc": 0.9519339196170704,
+      "auprc": 0.31600185297181194,
+      "f1_at_0.5": 0.09777777642011642,
+      "f1_optimal": 0.3599257884905394,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 55,
+      "class_name": "Q wave (posterior - V7-V9)",
+      "auroc": 0.9680830477916537,
+      "auprc": 0.3742824983574299,
+      "f1_at_0.5": 0.06451612710952759,
+      "f1_optimal": 0.389830508458058,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 56,
+      "class_name": "Atrial paced",
+      "auroc": 0.9895261845386534,
+      "auprc": 0.2881962031016614,
+      "f1_at_0.5": 0.222222238779068,
+      "f1_optimal": 0.3999999998,
+      "optimal_threshold": 0.2
+    },
+    {
+      "class_id": 57,
+      "class_name": "Ventricular paced",
+      "auroc": 0.9960105571912549,
+      "auprc": 0.32330808250547455,
+      "f1_at_0.5": 0.10526315867900848,
+      "f1_optimal": 0.36842105253462604,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 58,
+      "class_name": "LV pacing",
+      "auroc": 0.99738946737644,
+      "auprc": 0.8810059016322309,
+      "f1_at_0.5": 0.7764706015586853,
+      "f1_optimal": 0.8075117370512905,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 59,
+      "class_name": "Monomorph",
+      "auroc": 0.9798035073249681,
+      "auprc": 0.9896507487381815,
+      "f1_at_0.5": 0.9486880302429199,
+      "f1_optimal": 0.9533113058465187,
+      "optimal_threshold": 0.45
+    },
+    {
+      "class_id": 60,
+      "class_name": "Polymorph",
+      "auroc": 0.9914202055347993,
+      "auprc": 0.23885376711627537,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.34042553184246266,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 61,
+      "class_name": "QS complex in V1-V2-V3",
+      "auroc": 0.9789135514347013,
+      "auprc": 0.44994341711876146,
+      "f1_at_0.5": 0.15075376629829407,
+      "f1_optimal": 0.4523809523701814,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 62,
+      "class_name": "R complex in V5-V6",
+      "auroc": 0.9932907618129935,
+      "auprc": 0.5403665860562382,
+      "f1_at_0.5": 0.2857142984867096,
+      "f1_optimal": 0.504273504251954,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 63,
+      "class_name": "rSR' in V1-V2",
+      "auroc": 0.9928633543119076,
+      "auprc": 0.4897384781979702,
+      "f1_at_0.5": 0.019417477771639824,
+      "f1_optimal": 0.5126050419952687,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 64,
+      "class_name": "qRS in V5-V6-I, aVL",
+      "auroc": 0.9958668250874202,
+      "auprc": 0.5652590704956946,
+      "f1_at_0.5": 0.12987013161182404,
+      "f1_optimal": 0.549999999965625,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 65,
+      "class_name": "QRS complex negative in III",
+      "auroc": 0.9937596456325487,
+      "auprc": 0.5175892243520779,
+      "f1_at_0.5": 0.1600000113248825,
+      "f1_optimal": 0.5325443786667133,
+      "optimal_threshold": 0.35000000000000003
+    },
+    {
+      "class_id": 66,
+      "class_name": "R/S ratio in V1-V2 >1",
+      "auroc": 0.997207818109294,
+      "auprc": 0.017543859649122806,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.0,
+      "optimal_threshold": 0.5
+    },
+    {
+      "class_id": 67,
+      "class_name": "SV1 + RV5 or RV6 > 35 mm",
+      "auroc": 0.9823928585114234,
+      "auprc": 0.7499238892483473,
+      "f1_at_0.5": 0.42696627974510193,
+      "f1_optimal": 0.6954234613324807,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 68,
+      "class_name": "RV1 + SV6 > 11 mm",
+      "auroc": 0.9960396710484084,
+      "auprc": 0.4612043963893519,
+      "f1_at_0.5": 0.25,
+      "f1_optimal": 0.45070422528863324,
+      "optimal_threshold": 0.2
+    },
+    {
+      "class_id": 69,
+      "class_name": "RaVL > 11 mm",
+      "auroc": 0.9254088552054248,
+      "auprc": 0.0006680026720106881,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.0,
+      "optimal_threshold": 0.5
+    },
+    {
+      "class_id": 70,
+      "class_name": "Low voltage",
+      "auroc": 0.9626930524757736,
+      "auprc": 0.6794029808725223,
+      "f1_at_0.5": 0.5277291536331177,
+      "f1_optimal": 0.6156491831443868,
+      "optimal_threshold": 0.4
+    },
+    {
+      "class_id": 71,
+      "class_name": "Prolonged QT",
+      "auroc": 0.9097296949069691,
+      "auprc": 0.3912763706236189,
+      "f1_at_0.5": 0.06512604653835297,
+      "f1_optimal": 0.4115942028961647,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 72,
+      "class_name": "U wave",
+      "auroc": 0.9606871118658742,
+      "auprc": 0.13160570852207007,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.14285714282312925,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 73,
+      "class_name": "Early repolarization",
+      "auroc": 0.9723150428618905,
+      "auprc": 0.28339830161948526,
+      "f1_at_0.5": 0.02247191034257412,
+      "f1_optimal": 0.33165829144062015,
+      "optimal_threshold": 0.25
+    },
+    {
+      "class_id": 74,
+      "class_name": "Brugada",
+      "auroc": 0.9969328213056704,
+      "auprc": 0.6955818965517241,
+      "f1_at_0.5": 0.2857142984867096,
+      "f1_optimal": 0.7999999992,
+      "optimal_threshold": 0.15000000000000002
+    },
+    {
+      "class_id": 75,
+      "class_name": "Lead misplacement",
+      "auroc": 0.9506204517430381,
+      "auprc": 0.46029920103085314,
+      "f1_at_0.5": 0.3529411852359772,
+      "f1_optimal": 0.5714285711564626,
+      "optimal_threshold": 0.3
+    },
+    {
+      "class_id": 76,
+      "class_name": "no_qrs",
+      "auroc": 1.0,
+      "auprc": 1.0,
+      "f1_at_0.5": 0.0,
+      "f1_optimal": 0.999999995,
+      "optimal_threshold": 0.05
+    }
+  ]
+}

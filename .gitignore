@@ -1,0 +1,44 @@
+# ============================================================================
+# LeadGNet public repository
+# 只排除患者数据、标签、可视化原始输出与稿件；其余代码/权重/结果均提交。
+# ============================================================================
+
+# 明确不提交的本地数据与稿件
+ECG_preprocess/
+struct_doc_labels/
+Visual_plot_explain/
+2026.07.22.26358591v1.full.pdf
+report.md
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python 缓存与编译产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.so
+.ipynb_checkpoints/
+
+# 旧 git 历史（如为重建仓库而移出）
+.git_old/
+.git_old_*/
+
+# 临时文件
+tmp/
+temp/
+build/
+dist/
+*.o
+*.exe
+*.out
